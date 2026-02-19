@@ -1,0 +1,64 @@
+1 | articles exist deal tss time shar | articles exist deal tss time sharing system operating system ibm computers
+2 | interested articles written prie | interested articles written prieve udo pooch
+3 | intermediate languages construction mul | intermediate languages construction multitargeted compilers tcoll
+4 | interested mechanisms communicating bet | interested mechanisms communicating disjoint processes possibly exclusively distributed environment descriptions complete mechanisms implementations opposed theoretical work abstract problem remote procedure calls messagepassing examples interests
+5 | papers design implementation ed | papers design implementation editing interfaces windowmanagers command interpreters essential issues human interface design views improvements user efficiency effectiveness satisfaction
+6 | interested articles robotics motion plannin | interested articles robotics motion planning geometric combinatorial aspects interested dynamics arm motion
+7 | interested distributed algorithms concur | interested distributed algorithms concurrent programs processes communicate synchronize message passing areas interest include faulttolerance techniques understanding correctness algorithms
+8 | addressing schemes resources networks reso | addressing schemes resources networks resource addressing network operating systems
+9 | security considerations local networks network | security considerations local networks network operating systems distributed systems
+10 | parallel languages languages parallel computa | parallel languages languages parallel computation
+11 | setl high level languages | setl high level languages
+12 | portable operating systems | portable operating systems
+13 | code optimization space efficiency | code optimization space efficiency
+14 | find discussions optimal implementations | find discussions optimal implementations sort algorithms database management applications
+15 | find discussions horizontal microcode optim | find discussions horizontal microcode optimization special emphasis optimization loops global optimization
+16 | find descriptions handling operatin | find descriptions handling operating systems based multiple processes message passing
+17 | optimization intermediate machine code | optimization intermediate machine code
+18 | languages compilers parallel processors | languages compilers parallel processors especially highly horizontal microcoded machines code compaction
+19 | parallel algorithms | parallel algorithms
+20 | graph theoretic algorithms applicable sparse ma | graph theoretic algorithms applicable sparse matrices
+21 | computational complexity intractability classco | computational complexity intractability classcomplete reductions algorithms efficiency
+22 | interested hiddenline hiddensurface | interested hiddenline hiddensurface algorithms cylinders toroids spheres cones specialized topic computer graphics
+23 | distributed computing structures algorithms | distributed computing structures algorithms
+24 | applied stochastic processes | applied stochastic processes
+25 | performance evaluation modelling computer | performance evaluation modelling computer systems
+26 | concurrency control mechanisms operating system | concurrency control mechanisms operating systems
+27 | memory management aspects operating systems | memory management aspects operating systems
+28 | information packet radio networks parti | information packet radio networks interest algorithms packet routing dealing network topography interested hardware network
+29 | numbertheoretic algorithms especially involving | numbertheoretic algorithms especially involving prime number series sieves chinese remainder theorem
+30 | articles text formatting systems including wh | articles text formatting systems including systems examples tnroff scribe bravo
+31 | find articles describing si | find articles describing singular decomposition digital image processing applications include finding approximations original image restoring images subject noise article subject hc andrews cl patterson outer product expansions digital image processing american mathematical monthly vol 82
+32 | find articles describing graph algorit | find articles describing graph algorithms based eigenvalue decomposition singular decomposition ajacency matrix graph especially interested heuristic algorithms graph coloring graph isomorphism method
+33 | articles sensitivity eigenvalue | articles sensitivity eigenvalue decomposition real matrices zeroone matrices especially interested separation eigenspaces distinct eigenvalues articles subject davis wm kahn rotation eigenvectors permutation siam numerical analysis vol 7 1 1970 gw stewart error bounds approximate invariant subspaces closed linear operators siam numerical analysis vol 8 4 1971
+34 | interested isolation root polyn | interested isolation root polynomial article heindel le acm vol 18 533548 find recent material
+35 | probabilistic algorithms especially dealing | probabilistic algorithms especially dealing algebraic symbolic manipulation examples rabiin probabilistic algorithm finite field siam waztch probabilistic testing polynomial identities siam
+36 | fast algorithm contextfree language recogniti | fast algorithm contextfree language recognition parsing
+37 | articles describing relationship data | articles describing relationship data types concurrency type process synchronization attempt processes type correct messagepassing system notion types messages check sender message receiver treating bit stream type
+38 | type module nt want en | type module nt want entire literature abstract data types sure phrase avoid interested questions check module matches contexts
+39 | type compatibility mean languages tha | type compatibility mean languages allow programmer defined types want restrict extensible languages allow definition abstract data types programmersupplied definitions operators
+40 | list articles dealing data types | list articles dealing data types languages pascal clu alphard russell ada algol 68 el1 list languages referenced frequently papers languages catch languages interesting type structures missed
+41 | theory distributed systems databases subto | theory distributed systems databases subtopics special interest include reliability faulttolerance distributed systems atomicity distributed transactions synchronization algorithms resource allocation lower bounds models asynchronous parallel systems theory communicating processes protocols
+42 | computer performance evaluation techniques | computer performance evaluation techniques pattern recognition clustering
+43 | analysis perception shape humans com | analysis perception shape humans computers shape descriptions shape recognition computer twodimensional shapes measures circularity shape matching
+44 | texture analysis computer digitized texture | texture analysis computer digitized texture analysis texture synthesis perception texture
+45 | operations research models optimize | operations research models optimize information system performance includes fine tuning decisions secondary index selection reorganization distributed databases
+46 | application fuzzy subset theory clusteri | application fuzzy subset theory clustering information retrieval problems includes performance evaluation automatic indexing considerations
+47 | bayesian decision models optimize | bayesian decision models optimize information retrieval system performance includes stopping rules determine user cease scanning output retrieval search
+48 | computer science principles data | computer science principles data structures numerical methods generating optimization linear programming algorithms includes issues khachian russian ellipsoidal algorithm complexity algorithms
+49 | role information retrieval knowledge bas | role information retrieval knowledge based systems expert systems
+50 | parallel processors information retrieval | parallel processors information retrieval
+51 | parallel processors paging algorithms | parallel processors paging algorithms
+52 | modelling simulation agricultural ecosystem | modelling simulation agricultural ecosystems
+53 | mathematical induction group theory integers mod | mathematical induction group theory integers modulo probability binomial coefficients binomial theorem homomorphism morphism transitivity relations relation matrix
+54 | semantics programming languages including abst | semantics programming languages including abstract specifications data types denotational semantics proofs correctness
+55 | dealing star height regular langu | dealing star height regular languages regular expressions regular events
+56 | articles relation algebraic theory semigrou | articles relation algebraic theory semigroups monoids study automata regular languages
+57 | abstracts articles backus programming | abstracts articles backus programming liberated von neumann style functional style algebra programs cacm 21 1978 613641 rade millo rj lipton aj perlis letter acm forum cacm 22 1979 629630
+58 | algorithms statistical packages anova regr | algorithms statistical packages anova regression squares generalized linear models system design capabilities statistical formula interest student test wilcoxon sign tests multivariate univariate components included
+59 | dictionary construction accessing methods | dictionary construction accessing methods fast retrieval words lexical items morphologically related information hashing indexing methods applied english spelling natural language problems
+60 | hardware software relating database managem | hardware software relating database management systems database packages back end computers special associative hardware microcomputers attached disk heads things rap relational network codasyl hierarchical models systems system ims adabas total
+61 | information retrieval articles gerard salton | information retrieval articles gerard salton clustering bibliographic coupling citations cocitations vector space model boolean search methods inverted feedback
+62 | results relating parallel complexity theory | results relating parallel complexity theory pram uniform circuits
+63 | algorithms parallel computation especiall | algorithms parallel computation especially comparisons parallel sequential algorithms
+64 | list articles el1 ecl el1 | list articles el1 ecl el1 el1 nt remember

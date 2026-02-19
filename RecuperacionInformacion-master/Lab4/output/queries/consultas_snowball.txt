@@ -1,0 +1,64 @@
+1 | articl exist deal tss time shar | articl exist deal tss time share system oper system ibm comput
+2 | interest articl written prie | interest articl written priev udo pooch
+3 | intermedi languag construct mul | intermedi languag construct multitarget compil tcoll
+4 | interest mechan communic bet | interest mechan communic disjoint process possibl exclus distribut environ descript complet mechan implement oppos theoret work abstract problem remot procedur call messagepass exampl interest
+5 | paper design implement ed | paper design implement edit interfac windowmanag command interpret essenti issu human interfac design view improv user effici effect satisfact
+6 | interest articl robot motion plannin | interest articl robot motion plan geometr combinatori aspect interest dynam arm motion
+7 | interest distribut algorithm concur | interest distribut algorithm concurr program process communic synchron messag pass area interest includ faulttoler techniqu understand correct algorithm
+8 | address scheme resourc network reso | address scheme resourc network resourc address network oper system
+9 | secur consider local network network | secur consider local network network oper system distribut system
+10 | parallel languag languag parallel computa | parallel languag languag parallel comput
+11 | setl high level languag | setl high level languag
+12 | portabl oper system | portabl oper system
+13 | code optim space effici | code optim space effici
+14 | find discuss optim implement | find discuss optim implement sort algorithm databas manag applic
+15 | find discuss horizont microcod optim | find discuss horizont microcod optim special emphasi optim loop global optim
+16 | find descript handl operatin | find descript handl oper system base multipl process messag pass
+17 | optim intermedi machin code | optim intermedi machin code
+18 | languag compil parallel processor | languag compil parallel processor especi high horizont microcod machin code compact
+19 | parallel algorithm | parallel algorithm
+20 | graph theoret algorithm applic spars ma | graph theoret algorithm applic spars matric
+21 | comput complex intract classco | comput complex intract classcomplet reduct algorithm effici
+22 | interest hiddenlin hiddensurfac | interest hiddenlin hiddensurfac algorithm cylind toroid sphere cone special topic comput graphic
+23 | distribut comput structur algorithm | distribut comput structur algorithm
+24 | appli stochast process | appli stochast process
+25 | perform evalu model comput | perform evalu model comput system
+26 | concurr control mechan oper system | concurr control mechan oper system
+27 | memori manag aspect oper system | memori manag aspect oper system
+28 | inform packet radio network parti | inform packet radio network interest algorithm packet rout deal network topographi interest hardwar network
+29 | numbertheoret algorithm especi involv | numbertheoret algorithm especi involv prime number seri siev chines remaind theorem
+30 | articl text format system includ wh | articl text format system includ system exampl tnroff scribe bravo
+31 | find articl describ si | find articl describ singular decomposit digit imag process applic includ find approxim origin imag restor imag subject nois articl subject hc andrew cl patterson outer product expans digit imag process american mathemat month vol 82
+32 | find articl describ graph algorit | find articl describ graph algorithm base eigenvalu decomposit singular decomposit ajac matrix graph especi interest heurist algorithm graph color graph isomorph method
+33 | articl sensit eigenvalu | articl sensit eigenvalu decomposit real matric zeroon matric especi interest separ eigenspac distinct eigenvalu articl subject davi wm kahn rotat eigenvector permut siam numer analysi vol 7 1 1970 gw stewart error bound approxim invari subspac close linear oper siam numer analysi vol 8 4 1971
+34 | interest isol root polyn | interest isol root polynomi articl heindel le acm vol 18 533548 find recent materi
+35 | probabilist algorithm especi deal | probabilist algorithm especi deal algebra symbol manipul exampl rabiin probabilist algorithm finit field siam waztch probabilist test polynomi ident siam
+36 | fast algorithm contextfre languag recogn | fast algorithm contextfre languag recognit pars
+37 | articl describ relationship data | articl describ relationship data type concurr type process synchron attempt process type correct messagepass system notion type messag check sender messag receiv treat bit stream type
+38 | type modul nt want en | type modul nt want entir literatur abstract data type sure phrase avoid interest question check modul match context
+39 | type compat mean languag tha | type compat mean languag allow programm defin type want restrict extens languag allow definit abstract data type programmersuppli definit oper
+40 | list articl deal data type | list articl deal data type languag pascal clu alphard russel ada algol 68 el1 list languag referenc frequent paper languag catch languag interest type structur miss
+41 | theori distribut system databas subto | theori distribut system databas subtop special interest includ reliabl faulttoler distribut system atom distribut transact synchron algorithm resourc alloc lower bound model asynchron parallel system theori communic process protocol
+42 | comput perform evalu techniqu | comput perform evalu techniqu pattern recognit cluster
+43 | analysi percept shape human com | analysi percept shape human comput shape descript shape recognit comput twodimension shape measur circular shape match
+44 | textur analysi comput digit textur | textur analysi comput digit textur analysi textur synthesi percept textur
+45 | oper research model optim | oper research model optim inform system perform includ fine tune decis secondari index select reorgan distribut databas
+46 | applic fuzzi subset theori clusteri | applic fuzzi subset theori cluster inform retriev problem includ perform evalu automat index consider
+47 | bayesian decis model optim | bayesian decis model optim inform retriev system perform includ stop rule determin user ceas scan output retriev search
+48 | comput scienc principl data | comput scienc principl data structur numer method generat optim linear program algorithm includ issu khachian russian ellipsoid algorithm complex algorithm
+49 | role inform retriev knowledg bas | role inform retriev knowledg base system expert system
+50 | parallel processor inform retriev | parallel processor inform retriev
+51 | parallel processor page algorithm | parallel processor page algorithm
+52 | model simul agricultur ecosystem | model simul agricultur ecosystem
+53 | mathemat induct group theori integ mod | mathemat induct group theori integ modulo probabl binomi coeffici binomi theorem homomorph morphism transit relat relat matrix
+54 | semant program languag includ abst | semant program languag includ abstract specif data type denot semant proof correct
+55 | deal star height regular langu | deal star height regular languag regular express regular event
+56 | articl relat algebra theori semigrou | articl relat algebra theori semigroup monoid studi automata regular languag
+57 | abstract articl backus program | abstract articl backus program liber von neumann style function style algebra program cacm 21 1978 613641 rade millo rj lipton aj per letter acm forum cacm 22 1979 629630
+58 | algorithm statist packag anova regr | algorithm statist packag anova regress squar general linear model system design capabl statist formula interest student test wilcoxon sign test multivari univari compon includ
+59 | dictionari construct access method | dictionari construct access method fast retriev word lexic item morpholog relat inform hash index method appli english spell natur languag problem
+60 | hardwar softwar relat databas managem | hardwar softwar relat databas manag system databas packag back end comput special associ hardwar microcomput attach disk head thing rap relat network codasyl hierarch model system system im adaba total
+61 | inform retriev articl gerard salton | inform retriev articl gerard salton cluster bibliograph coupl citat cocit vector space model boolean search method invert feedback
+62 | result relat parallel complex theori | result relat parallel complex theori pram uniform circuit
+63 | algorithm parallel comput especial | algorithm parallel comput especi comparison parallel sequenti algorithm
+64 | list articl el1 ecl el1 | list articl el1 ecl el1 el1 nt rememb
